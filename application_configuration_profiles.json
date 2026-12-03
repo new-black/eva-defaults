@@ -442,7 +442,9 @@
     "OrganizationUnitCulture",
     "SignalR:BaseUrl",
     "SignalR:Hubs",
-    "Urls:Assets"
+    "Urls:Api",
+    "Urls:Assets",
+    "Urls:Store"
   ],
   "eva-suite-admin": [
     "App:AddressAutoCompleteRegionValue",
