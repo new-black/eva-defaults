@@ -163,6 +163,7 @@
     "App:CashExpense:Image:Enabled",
     "App:CashExpense:Image:Enforced",
     "App:CashExpense:WarningThreshold",
+    "App:CashJournal:AllowDepositFromCashDrawer",
     "App:CashJournal:RequestRecount",
     "App:CashJournal:ShowExpectedAmount",
     "App:CashJournal:UseCashFloat",
