@@ -166,6 +166,7 @@
     "App:CashJournal:AllowDepositFromCashDrawer",
     "App:CashJournal:RequestRecount",
     "App:CashJournal:ShowExpectedAmount",
+    "App:CashJournal:ShowMidDayCashAlerts",
     "App:CashJournal:UseCashFloat",
     "App:CFD:AutoDisconnectTimer",
     "App:CFD:NewDesign",
