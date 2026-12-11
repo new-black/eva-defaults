@@ -410,6 +410,7 @@
     "App:CFD:Lokalise:AccessToken",
     "App:CFD:Lokalise:ProjectID",
     "App:CFD:NewDesign",
+    "App:CFD:ShowOriginalPrice",
     "App:CFDCommunication:Enabled",
     "App:Customer:AccountType",
     "App:Customer:ShowAddresses",
