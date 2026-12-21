@@ -318,7 +318,7 @@
     "App:TapToPay:AllowPartialPayment",
     "App:TapToPay:DisableWarmUp",
     "App:TapToPay:ShowTutorial",
-    "App:TapToShareEnabled",
+    "App:TapToShare:Enabled",
     "App:TaskPresence",
     "App:Tasks:PermissionBasedVisibility",
     "App:TaxFree:PromptEnabled",
