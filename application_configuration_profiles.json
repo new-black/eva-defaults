@@ -501,6 +501,7 @@
     "Orders:Lines:UnitPriceCorrections:RequireReason",
     "RequiredData:Order:RequireUserWhenCompany",
     "Customer:BlockChangeEmailAddress",
+    "Customer:DateOfBirth:HideBirthYear",
     "TrackUserBoughtProductOwner",
     "RequireScriptEditApproval",
     "CashJournal:Deposit:AllowOnlyFromSafe",
