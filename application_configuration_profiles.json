@@ -461,6 +461,7 @@
     "App:OverrulingUserLanguage",
     "App:PickupAvailability:IncludeOrganizationUnitsWithoutStock",
     "App:PreferredFieldsToWarnAbout",
+    "App:WarnWhenAllListedFieldsEmpty",
     "App:PrintTasks:HideDelete",
     "App:ProductDetail:Properties",
     "App:ReceiveGoods:AllowPartialReceive",
