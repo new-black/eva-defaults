@@ -327,6 +327,7 @@
     "App:UseGetAddressForZipcodeInNL",
     "App:UserSearchType",
     "App:VersionStatus:Expiration",
+    "App:WatchtowerAutoApplyOrganizationUnit:Enabled",
     "App:WatchtowerOrganizationUnitWarning:Enabled",
     "App:WatchtowerSelfOnboarding:Enabled",
     "App:WishLists:Enabled",
