@@ -160,6 +160,7 @@
     "App:BankDeposits:DefaultPending",
     "App:BankDeposits:RequireSignature",
     "App:BIDashboards:Enabled",
+    "App:BlockCustomerCreateFromCheckout",
     "App:CashDrawer:HideOpenButton",
     "App:CashDrawer:OpenReason",
     "App:CashExpense:Image:Enabled",
@@ -402,6 +403,7 @@
   ],
   "eva-cfd-app": [
     "Addresses:SecondaryAddressLineCountries",
+    "App:BlockCustomerCreateFromCheckout",
     "App:CFD:CollapseBundles",
     "App:CFD:ContentCategory",
     "App:CFD:Contentful:AccessToken",
